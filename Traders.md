@@ -32,6 +32,8 @@ needs to be traded with to unlock some trades
 can have a lot of the weapons from vaders expansion as these
 
 # Reaper
+![image](https://user-images.githubusercontent.com/111386613/213821863-77574866-8d10-4529-9bb7-b4047b72cc5b.png)
+
 ![image](https://user-images.githubusercontent.com/111386613/213821658-10dd12bc-f97b-4d5a-b809-08a51c523e51.png)
 
 ![image](https://user-images.githubusercontent.com/111386613/213821676-ce4fb791-bb0b-4130-919a-a808e280ca15.png)
