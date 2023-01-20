@@ -1,0 +1,1 @@
+Vaders expansion adds new mobs that trade items with you this page will show what mobs trade items and all there trades
