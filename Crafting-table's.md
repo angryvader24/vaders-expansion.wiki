@@ -4,7 +4,7 @@ here's the list of them and some info on them
 Sapphire crafting table
 this is used to make a lot of the basic items from vaders expansion
 like tools and weapons
-
+![](https://user-images.githubusercontent.com/111386613/213816749-75921553-dc6c-43e5-994e-50dd415a6d7a.png)
 Crusher
 the crusher is used to crush items like ores to get double the amount
 or flowers to get more dye
