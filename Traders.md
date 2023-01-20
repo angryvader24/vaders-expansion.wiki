@@ -20,6 +20,7 @@ Vaders expansion adds new mobs that trade items with you this page will show wha
 
 # Void Enchanter
 needs to be traded with to unlock some trades
+
 ![image](https://user-images.githubusercontent.com/111386613/213821357-2e4cb2d6-cd72-4ca6-8694-476f76a5e983.png)
 
 ![image](https://user-images.githubusercontent.com/111386613/213821454-8c18f590-eb23-46aa-a495-e9c39fb0fb9f.png)
