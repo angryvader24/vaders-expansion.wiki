@@ -22,3 +22,15 @@ Electrum mace
 
 Drops
 Netherrack, Gold nugget, Topaz nugget
+
+## Elite Basalt Zombie
+![image](https://user-images.githubusercontent.com/111386613/214205189-da2417bd-ff2b-41c6-8d97-99a9b8c30043.png)
+
+Health 600
+
+Damage 45
+
+When close to the boss it gives weakness to you
+
+Drops
+Basalt, iron nugget, topaz nugget
