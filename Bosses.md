@@ -1,4 +1,17 @@
-# Elite version
+# Normal bosses
+
+## Basalt Golem
+![image](https://user-images.githubusercontent.com/111386613/214206913-0a42bb31-8d41-4219-8764-ff5ea4e7b530.png)
+
+Health 750
+
+Damage 20
+
+Spawns in a structure that generates in the nether
+
+Drops Gold block, Iron block, Basalt, Basalt fragment, Sapphire block, Excalibur core, Jade block
+
+# Elite versions
 elite versions are a type of boss that is a stronger version of the original mob
 
 ## Elite Magma Zombie
