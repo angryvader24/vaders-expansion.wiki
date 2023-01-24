@@ -16,11 +16,22 @@ Drops Gold block, Iron block, Basalt, Basalt fragment, Sapphire block, Excalibur
 ## Forest Guardian
 ![image](https://user-images.githubusercontent.com/111386613/214207365-144e26af-75d2-44a4-9ec5-7f5eda4f331b.png)
 
-in early development
+In early development
 
 Health 300
 
 Ranged attack shoots projectiles that explode
+
+## Void Guardian
+![image](https://user-images.githubusercontent.com/111386613/214207711-d932f0ad-f129-40ee-80d8-288d5700f4b8.png)
+
+In early development
+
+Health 1000
+
+Damage 20
+
+Drops Void auto cannon, Void sword, Void watcher summon staff, Void watcher eye, Endaron shard
 
 # Elite versions
 elite versions are a type of boss that is a stronger version of the original mob
@@ -81,6 +92,8 @@ Ender pearl, Ender eye, Sapphire, Jade, Electrum dust, End corrupted amethyst sh
 
 ## Elite Rolling Boulder
 ![image](https://user-images.githubusercontent.com/111386613/214206689-5b9ce25b-9164-4d5a-be1d-bc9e87c96286.png)
+
+In early development
 
 health 150
 
