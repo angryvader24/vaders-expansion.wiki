@@ -54,3 +54,21 @@ Has ranged attack shoots Void launcher projectiles
 
 Drops
 Ender pearl, Ender eye, Sapphire, Jade, Electrum dust, End corrupted amethyst shard, Void watcher eye, Endaron, Endaron shard
+
+## Elite Rolling Boulder
+![image](https://user-images.githubusercontent.com/111386613/214206689-5b9ce25b-9164-4d5a-be1d-bc9e87c96286.png)
+
+health 150
+
+Damage 8
+
+Makes clones of itself
+
+Clone stats
+
+Health 75
+
+Damage 4
+
+Drops
+Cobblestone
