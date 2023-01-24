@@ -1,5 +1,7 @@
 # Normal bosses
 
+These bosses are just your normal bosses like the wither etc
+
 ## Basalt Golem
 ![image](https://user-images.githubusercontent.com/111386613/214206913-0a42bb31-8d41-4219-8764-ff5ea4e7b530.png)
 
