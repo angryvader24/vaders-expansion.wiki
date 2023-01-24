@@ -13,6 +13,15 @@ Spawns in a structure that generates in the nether
 
 Drops Gold block, Iron block, Basalt, Basalt fragment, Sapphire block, Excalibur core, Jade block
 
+## Forest Guardian
+![image](https://user-images.githubusercontent.com/111386613/214207365-144e26af-75d2-44a4-9ec5-7f5eda4f331b.png)
+
+in early development
+
+Health 300
+
+Ranged attack shoots projectiles that explode
+
 # Elite versions
 elite versions are a type of boss that is a stronger version of the original mob
 
