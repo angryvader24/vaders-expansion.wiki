@@ -34,3 +34,23 @@ When close to the boss it gives weakness to you
 
 Drops
 Basalt, iron nugget, topaz nugget
+
+## Elite Void Watcher
+![image](https://user-images.githubusercontent.com/111386613/214205667-aa0f15b2-bca3-4bc4-99c1-a2deb5cd3d18.png)
+
+Health 700
+
+Damage 40
+
+Drops
+Ender pearl, Ender eye, Sapphire, Jade, Electrum dust, End corrupted amethyst shard, Void watcher eye, Endaron shard
+
+## Elite Void Overseer
+![image](https://user-images.githubusercontent.com/111386613/214206203-56d0565d-a038-4a46-8453-6f2efeecc5a8.png)
+
+Health 1500
+
+Has ranged attack shoots Void launcher projectiles
+
+Drops
+Ender pearl, Ender eye, Sapphire, Jade, Electrum dust, End corrupted amethyst shard, Void watcher eye, Endaron, Endaron shard
