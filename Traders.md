@@ -1,4 +1,5 @@
 Vaders expansion adds new mobs that trade items with you this page will show what mobs trade items and all there trades
+oh and all of the traders restock every now and then
 
 # Void Trader
 ![image](https://user-images.githubusercontent.com/111386613/213822031-2721a81b-fa2d-45d7-bd74-81fe91fed0d6.png)
