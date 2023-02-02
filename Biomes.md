@@ -18,6 +18,10 @@ the candy biome replaces the jungle edge biome
 
 the floor is cotton candy grass and cake dirt under that is sugar rock
 
+solid lemon soda generates on top of water
+
+candy cane structures can spawn here
+
 gingerbread zombies can spawn here
 
 topaz ore can generate in the sugar rock
